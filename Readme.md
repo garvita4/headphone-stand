@@ -103,14 +103,14 @@ The design is split into four sections:
 
 ## Bill of Materials (BOM)
 
-| Part | Description | Qty | Unit Price | Total | Vendor | Link |
-| :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| **[Magnet (4mm × 2mm)](https://onlyscrews.in/products/4mm-diameter-neodymium-disc-magnets-n35?variant=51058762219833)** | Magnetic module mounting and hidden lid | 16 | $0.07 | $1.12 | Onlyscrews | [Buy Here](https://onlyscrews.in/products/4mm-diameter-neodymium-disc-magnets-n35?variant=51058762219833) |
-| **[Super Glue](https://onlyscrews.in/products/kwality-777-non-whitening-extremely-strong-bonding-adhesive-20g)** | Magnets and electronics | 1 | $0.47 | $0.47 | Onlyscrews | [Buy Here](https://onlyscrews.in/products/kwality-777-non-whitening-extremely-strong-bonding-adhesive-20g) |
-| **TP4056 Type-C Module** | USB-C LiPo charging board | 1 | ~$0.60 | ~$0.60 | Robu.in | [Buy Here](https://robu.in/) |
-| **5V Blue COB LED Strip** | Headphone stand lighting | 1 | ~$1.50 | ~$1.50 | Robu.in | [Buy Here](https://robu.in/) |
-| **3.7V LiPo Battery** | Internal power supply | 1 | ~$3.50 | ~$3.50 | Robu.in | [Buy Here](https://robu.in/) |
-| **Mini Slide Switch** | LED power toggle | 1 | ~$0.25 | ~$0.25 | Robu.in | [Buy Here](https://robu.in/) |
-| **Silicone Bumper Feet (8mm)** | Anti-slip base pads | 4 | ~$0.10 | ~$0.40 | Robu.in | [Buy Here](https://robu.in/) |
-| **[3D Printed Parts](https://printlegion.hackclub.com/)** | BASE_TRAY, HIDDENPLATE, HEADPHONE_STAND, PHONE_STAND, WATCH_STAND | 1 | ~$18.00 | ~$28.00 | printlegion.hackclub | [Buy Here](https://printlegion.hackclub.com/) |
-| **Total** | | | | **~$35.84** | | |
+| Part | Description | Qty | Unit Price | Total | Vendor / Link |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| **Magnet (4mm × 2mm)** | Magnetic module mounting and hidden lid | 20 | $0.07 | $1.40 | [onlyscrews](https://onlyscrews.in/products/4mm-diameter-neodymium-disc-magnets-n35?variant=51058762219833) |
+| **Super Glue** | Magnets and electronics | 1 | $0.49 | $0.49 | [onlyscrews](https://onlyscrews.in/products/kwality-777-non-whitening-extremely-strong-bonding-adhesive-20g) |
+| **TP4056 Type-C Module** | USB-C LiPo charging board | 1 | $0.19 | $0.19 | [quartz](https://quartzcomponents.com/products/tp4056-battery-charging-protection-module-type-c?srsltid=AY6E9616qtBjJyrB2OX6ZFZBStCvkWAX97poUGw46Sn32KFcy7ZAeoYz) |
+| **5V Blue COB LED Strip** | Headphone stand lighting | 1 | $18.94 | $18.94 | [amazon](https://www.amazon.in/UVTaoYuan-Non-Dimmable-Brightness-Flexible-Backlight/dp/B0CX4MTTH6) |
+| **3.7V LiPo Battery** | Power supply | 1 | $1.67 | $1.67 | [quartz](https://quartzcomponents.com/products/3-7v-800mah-li-po-rechargeable-battery?variant=42592069026026&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=20393598841&gbraid=0AAAAACPPFdPnAwEbB6OMyE6lOxiJ73YBL&gclid=CjwKCAiA_vPYBhA4EiwAiexW8j00lrMVy7teeyaQX8q5EYWyn8N0pHYgywutpOvp_qHfT8J2DsoIpBoCE1cQAvD_BwE) |
+| **Mini Slide Switch** | LED power toggle | 1 | $0.10 | $0.10 | [robu](https://robu.in/product/1-month-warranty-257/?gad_source=1&gad_campaignid=17427802703&gbraid=0AAAAADvLFWdw0z6xbqKuo_Iep_K6aMvvf&gclid=CjwKCAiA_vPYBhA4EiwAiexW8osy4Fij82wojgooQ4vP2h2kvx40p8CvZOvrCx5sGDRyss3mJC2AMBoCuGAQAvD_BwE) |
+| **3D Printed Parts** | `BASE_TRAY`, `HIDDENPLATE`, `HEADPHONE_STAND`, `PHONE_STAND`, `WATCH_STAND` | 1 | $10.00 | $10.00 | [printlegion.hackclub](https://printlegion.hackclub.com/) |
+| **Tax & Shipping** | For the whole order | - | - | $0.00 | - |
+| **Total** | | | | **$32.79** | |
