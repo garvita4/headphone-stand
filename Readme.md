@@ -5,7 +5,7 @@
 ![Final Cad view](images/FINAL3.png)
 ![Final Cad view](images/FINAL4.png)
 
-My desk was a mess of cables, a phone leaning on a book, and headphones just lying on the table. So I made one dock for all of it. It's a 3D printed base tray with a battery inside, and the headphone stand, phone stand and watch stand all snap onto it with small magnets, so I can move them around whenever I want. The headphone stand has a blue LED strip, and there's a secret compartment on the right side with a false bottom. [add a line about why you made this / what you use it for]
+My desk was a mess of cables, a phone leaning on a book, and headphones just lying on the table. So I made one dock for all of it. It's a 3D printed base tray with a battery inside, and the headphone stand, phone stand and watch stand all snap onto it with small magnets, so I can move them around whenever I want. The headphone stand has a blue LED strip, and there's a secret compartment on the right side with a false bottom. 
 
 The design is split into four sections:
 
@@ -39,12 +39,13 @@ The design is split into four sections:
 
 ### Part 1: Preparing the Main Base (BASE_TRAY)
 
-#### 1. Install the Bottom Magnets and Silicone Feet
-* Flip BASE_TRAY upside down.
-* Stick the 8mm silicone bumper dots into the four corner recesses on the bottom.
-* Find the magnet holes under the phone stand pad, the watch stand pad, the headphone stand pad, and the corner of the secret pocket. Put a small drop of super glue in each and press a 4mm × 2mm magnet in until it's flush.
+#### 1. Join the Base Tray and Install the Bottom Magnets & Silicone Feet
+- Because `BASE_TRAY` is too wide for a standard print bed, split it in half in your slicer before printing, then align the two halves flat on a table and join them together using super glue. Let the seam set completely before moving on.
+- Flip `BASE_TRAY` upside down.
+- Stick the 8mm silicone bumper dots into the four corner recesses on the bottom.
+- Find the magnet holes under the phone stand pad, the watch stand pad, the headphone stand pad, and the corner of the secret pocket. Put a small drop of super glue in each and press a 4mm × 2mm magnet in until it's flush.
 
-> IMPORTANT: Keep the polarity the same on every upward-facing magnet on the base, otherwise the stands will repel instead of snap. Test each magnet against the matching stand before gluing. [say here if this went wrong for you]
+> IMPORTANT: Keep the polarity the same on every upward-facing magnet on the base, otherwise the stands will repel instead of snap. Test each magnet against the matching stand before gluing. 
 
 ![Base Tray Bottom Wire Channels](images/BASETRAYBOTTOM.png)
 
